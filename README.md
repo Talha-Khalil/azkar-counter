@@ -1,50 +1,58 @@
-# Welcome to your Expo app 👋
+# Azkar Counter
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A beautiful, modern azkar counter app for counting your daily prayers and dhikr. Built with React Native and Expo.
 
-## Get started
+## Features
 
-1. Install dependencies
+- **Digital Counter**: Clean, digital watch-style display with 6-digit counter
+- **Touch Controls**: Large, responsive increment button with haptic feedback
+- **Reset Functionality**: Easy reset button to start over
+- **Persistent Storage**: Count is automatically saved using AsyncStorage
+- **Multiple Themes**: 4 beautiful color themes (Ocean, Forest, Sunset, Purple)
+- **Lock Feature**: Prevent accidental increments with the lock button
+- **Sound Toggle**: Enable/disable haptic feedback
+- **Orientation Lock**: Lock screen orientation if needed
+- **Modern UI**: Clean, minimalist design with smooth animations
 
-   ```bash
-   npm install
-   ```
+## Usage
 
-2. Start the app
+1. **Increment**: Tap the large "+" button to count up
+2. **Reset**: Use the refresh button to reset to 0
+3. **Change Theme**: Tap the palette button to cycle through themes
+4. **Lock/Unlock**: Use the lock button to prevent accidental changes
+5. **Sound**: Toggle haptic feedback with the speaker button
+6. **Orientation**: Lock screen orientation with the phone icon
 
-   ```bash
-   npx expo start
-   ```
+## Technical Details
 
-In the output, you'll find options to open the app in a
+- Built with React Native and Expo
+- Uses AsyncStorage for persistent data
+- Implements haptic feedback for better UX
+- Responsive design that works on all screen sizes
+- TypeScript for type safety
+- Modern React patterns with hooks
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Getting Started
 
 ```bash
-npm run reset-project
+# Install dependencies
+npm install
+
+# Start the development server
+npm start
+
+# Run on iOS
+npm run ios
+
+# Run on Android
+npm run android
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Theme Colors
 
-## Learn more
+- **Ocean**: Blue tones with cyan accents
+- **Forest**: Green tones with emerald accents  
+- **Sunset**: Orange/amber tones with warm accents
+- **Purple**: Purple tones with violet accents
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Each theme includes carefully selected colors for optimal contrast and readability.
